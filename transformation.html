@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Transformation</title>
+
+    <link rel="stylesheet" href="transformation.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+            🍲 REPLATE
+        </div>
+
+        <nav>
+
+            <a href="homepage.html">Home</a>
+            <a href="#">Transformation</a>
+            <a href="#" onclick="logout()">Logout</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <h1>🍽 Food Transformation</h1>
+
+        <p>
+            Enter any food name to get recipe ideas, storage tips,
+            nutrition, shelf life, compost suggestions and food safety tips.
+        </p>
+
+    </section>
+
+    <!-- Search -->
+
+    <section class="search">
+
+        <input
+            type="text"
+            id="foodInput"
+            placeholder="Example: Pizza, Biryani, Idli...">
+
+        <button onclick="transformFood()">
+            Search
+        </button>
+
+    </section>
+
+    <!-- Result -->
+
+    <section id="resultSection" class="result-section">
+
+        <div class="result-card">
+
+            <h2 id="foodTitle">
+                Food Name
+            </h2>
+
+            <div class="box">
+
+                <h3>🍳 Transformation Recipes</h3>
+
+                <ul id="recipeList">
+
+                </ul>
+
+            </div>
+
+            <div class="box">
+
+                <h3>❄ Storage Tips</h3>
+
+                <p id="storageText"></p>
+
+            </div>
+
+            <div class="box">
+
+                <h3>⏳ Shelf Life</h3>
+
+                <p id="shelfLife"></p>
+
+            </div>
+
+            <div class="box">
+
+                <h3>💪 Nutrition</h3>
+
+                <p id="nutrition"></p>
+
+            </div>
+
+            <div class="box">
+
+                <h3>🐄 Animal Feed</h3>
+
+                <p id="animalFeed"></p>
+
+            </div>
+
+            <div class="box">
+
+                <h3>🌱 Compost</h3>
+
+                <p id="compost"></p>
+
+            </div>
+
+            <div class="box">
+
+                <h3>⚠ Food Safety Tips</h3>
+
+                <p id="safety"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="expiry-checker">
+
+    <h2>📅 Food Freshness Checker</h2>
+
+    <input type="date" id="expiryDate">
+
+    <button onclick="checkExpiry()">
+        Check Food Status
+    </button>
+
+    <div id="expiryResult"></div>
+
+</section>
+
+<section class="donation-section">
+
+    <h2>🎯 Donation Recommendation</h2>
+
+    <button onclick="recommendFood()">
+        Check Recommendation
+    </button>
+
+    <div id="recommendation"></div>
+
+</section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 REPLATE | Food Transformation Module
+        </p>
+
+    </footer>
+
+    <script src="transformation.js"></script>
+
+</body>
+
+</html>

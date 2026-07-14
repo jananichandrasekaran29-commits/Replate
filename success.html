@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>REPLATE | Food Verification</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#dff6dd,#ffffff,#f1f8e9);
+
+}
+
+.container{
+
+    width:500px;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.check{
+
+    font-size:80px;
+    color:#28a745;
+    margin-bottom:20px;
+
+}
+
+h1{
+
+    color:#2e7d32;
+    margin-bottom:15px;
+
+}
+
+p{
+
+    color:#555;
+    font-size:18px;
+    margin-bottom:15px;
+
+}
+
+#foodId{
+
+    font-size:22px;
+    font-weight:bold;
+    color:#1b5e20;
+    margin-bottom:25px;
+
+}
+
+.btn{
+
+    display:inline-block;
+    padding:12px 25px;
+    background:#4CAF50;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#2e7d32;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="check">✅</div>
+
+<h1>Food Donation Verified Successfully</h1>
+
+<p>
+The donated food has been successfully verified.
+</p>
+
+<div id="foodId"></div>
+
+<a href="homepage.html" class="btn">
+🏠 Back to Home
+</a>
+
+</div>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+
+const foodId = params.get("id");
+
+if(foodId){
+
+document.getElementById("foodId").innerHTML =
+"Food ID : <b>" + foodId + "</b>";
+
+}else{
+
+document.getElementById("foodId").innerHTML =
+"Food ID : <b>Unknown</b>";
+
+}
+
+</script>
+
+</body>
+</html>

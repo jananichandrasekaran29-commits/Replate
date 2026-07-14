@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>REPLATE | For Animals</title>
+
+    <link rel="stylesheet" href="animals.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+
+            <img src="logo.jpeg" alt="Food Bridge Logo">
+
+            <h2>REPLATE</h2>
+
+        </div>
+
+        <a href="homepage.html" class="home-btn">🏠 Home</a>
+
+    </header>
+
+    <!-- Title -->
+
+    <section class="title">
+
+        <h1>🐾 Food Donation For Animals</h1>
+
+        <p>
+            Donate your leftover food safely to help stray animals.
+        </p>
+
+    </section>
+
+    <!-- Form -->
+
+    <div class="container">
+
+        <form id="animalForm">
+
+            <label>Donor Name</label>
+
+            <input type="text" id="name" placeholder="Enter Your Name" required>
+
+
+            <label>Mobile Number</label>
+
+            <input type="tel" id="phone" placeholder="Enter Mobile Number" required>
+
+
+            <label>Pickup Address</label>
+
+            <textarea id="address" rows="3" placeholder="Enter Pickup Address" required></textarea>
+
+
+            <label>Animal Type</label>
+
+            <select id="animal" required>
+
+                <option value="">Select Animal</option>
+
+                <option>🐕 Dog</option>
+
+                <option>🐈 Cat</option>
+
+                <option>🐄 Cow</option>
+
+                <option>🐐 Goat</option>
+
+                <option>🐦 Birds</option>
+
+                <option>🐒 Monkey</option>
+
+                <option>Others</option>
+
+            </select>
+
+
+            <label>Food Item</label>
+
+            <input type="text" id="food" placeholder="Example : Rice, Biscuits, Milk" required>
+
+
+            <label>Quantity</label>
+
+            <input type="number" id="quantity" placeholder="Enter Quantity" required>
+
+
+            <label>Food Condition</label>
+
+            <select id="condition" required>
+
+                <option value="">Select Condition</option>
+
+                <option>Fresh</option>
+
+                <option>Safe for Animals</option>
+
+            </select>
+
+
+            <label>Upload Food Image</label>
+
+            <input type="file" id="image" accept="image/*">
+
+
+            <label>Additional Notes</label>
+
+            <textarea id="notes" rows="4" placeholder="Any special instructions..."></textarea>
+
+            <label>
+
+                <input type="checkbox" required>
+
+                I confirm this food is safe for animals.
+
+            </label>
+
+            <button type="submit">
+
+                🐾 Donate For Animals
+
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Animal Care Tips -->
+
+    <section class="tips">
+
+        <h2>🐾 Animal Feeding Tips</h2>
+
+        <div class="tips-box">
+
+            <div class="tip-card">
+                <h3>🐕 Dogs</h3>
+                <p>Rice, Chicken, Biscuits and Clean Water.</p>
+            </div>
+
+            <div class="tip-card">
+                <h3>🐈 Cats</h3>
+                <p>Fish, Milk (occasionally), Chicken and Water.</p>
+            </div>
+
+            <div class="tip-card">
+                <h3>🐄 Cows</h3>
+                <p>Grass, Vegetables, Fruits and Water.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Success Popup -->
+
+    <div id="popup" class="popup">
+
+        <h2>🎉 Donation Submitted!</h2>
+
+        <p>
+
+            Thank You ❤️<br><br>
+
+            Your donation for stray animals has been submitted successfully.
+
+        </p>
+
+        <button onclick="closePopup()">
+
+            OK
+
+        </button>
+
+    </div>
+
+    <script src="animals.js"></script>
+
+</body>
+
+</html>

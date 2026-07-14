@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>REPLATE | Carbon Savings Certificate</title>
+
+    <link rel="stylesheet" href="carbon.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+
+            <img src="logo.jpeg" alt="Food Bridge Logo">
+
+            <h2>REPLATE</h2>
+
+        </div>
+
+        <a href="homepage.html" class="home-btn">🏠 Home</a>
+
+    </header>
+
+    <!-- Title -->
+
+    <section class="title">
+
+        <h1>🌱 Carbon Savings Certificate</h1>
+
+        <p>
+            Generate your environmental impact certificate for food donations.
+        </p>
+
+    </section>
+
+    <!-- Form -->
+
+    <div class="container">
+
+        <form id="carbonForm">
+
+            <label>Donor Name</label>
+            <input type="text" id="donorName" placeholder="Enter Donor Name" required>
+
+            <label>Food Item</label>
+            <input type="text" id="foodItem" placeholder="Example : Lemon Rice" required>
+
+            <label>Food Quantity (Kg)</label>
+            <input type="number" id="quantity" placeholder="Example : 10" required>
+
+            <label>Date of Donation</label>
+            <input type="date" id="date" required>
+
+            <button type="submit">
+                🌿 Generate Certificate
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Certificate -->
+
+    <div class="certificate" id="certificate">
+
+        <div class="certificate-border">
+
+            <img src="logo.jpeg" class="certificate-logo">
+
+            <h1>🏆 Carbon Savings Certificate</h1>
+
+            <h3>REPLATE</h3>
+
+            <p class="presented">
+                This Certificate is Proudly Presented To
+            </p>
+
+            <h2 id="cName">DONOR NAME</h2>
+
+            <p class="text">
+                For donating surplus food and contributing towards
+                a cleaner and greener environment.
+            </p>
+
+            <div class="details">
+
+                <p><strong>🍱 Food Item :</strong> <span id="cFood"></span></p>
+
+                <p><strong>⚖ Quantity :</strong> <span id="cQty"></span> Kg</p>
+
+                <p><strong>🌱 Carbon Saved :</strong> <span id="cCarbon"></span> Kg CO₂</p>
+
+                <p><strong>❤️ People Helped :</strong> <span id="cPeople"></span></p>
+
+                <p><strong>📅 Date :</strong> <span id="cDate"></span></p>
+
+            </div>
+
+            <div class="signature">
+
+                <div>
+                    ____________________
+                    <br>
+                    Replate Team
+                </div>
+
+                <div>
+                    ______________________
+                    <br>
+                    Authorized Team
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="buttons">
+
+        <button id="downloadBtn">
+            ⬇ Download Certificate
+        </button>
+
+    </div>
+
+    <!-- Congratulations Popup -->
+
+    <div id="popup" class="popup">
+
+        <h2>🎉 Congratulations!</h2>
+
+        <p>
+
+            Your Carbon Savings Certificate has been downloaded successfully.
+
+            <br><br>
+
+            🌱 Thank you for protecting our planet!
+
+        </p>
+
+        <button onclick="goHome()">
+
+            Back To Home
+
+        </button>
+
+    </div>
+
+    <!-- Glitter Container -->
+
+    <canvas id="confetti"></canvas>
+
+    <script src="carbon.js"></script>
+
+</body>
+
+</html>

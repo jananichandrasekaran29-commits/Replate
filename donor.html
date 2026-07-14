@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>REPLATE | Donor Module</title>
+
+    <link rel="stylesheet" href="donor.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+
+            <img src="logo.jpeg" alt="Food Bridge Logo">
+
+            <h2>REPLATE</h2>
+
+        </div>
+
+        <a href="homepage.html" class="home-btn">🏠 Home</a>
+
+    </header>
+
+
+    <!-- Title -->
+
+    <section class="title">
+
+        <h1>🍱 Donor Module</h1>
+
+        <p>Share your extra food and help people & animals in need.</p>
+
+    </section>
+
+
+    <!-- Donation Form -->
+
+    <div class="container">
+
+        <form id="donationForm">
+
+            <label>Donor Name</label>
+
+            <input type="text" id="name" placeholder="Enter Your Name" required>
+
+
+            <label>Mobile Number</label>
+
+            <input type="tel" id="phone" placeholder="Enter Mobile Number" required>
+
+
+            <label>Pickup Address</label>
+
+            <textarea id="address" rows="3" placeholder="Enter Pickup Address" required></textarea>
+
+
+            <label>Food Type</label>
+
+            <select id="foodType" required>
+
+                <option value="">Select Food Type</option>
+
+                <option>Veg</option>
+
+                <option>Non-Veg</option>
+
+                <option>Both</option>
+
+            </select>
+
+
+            <label>Food Item Name</label>
+
+            <input type="text" id="foodName" placeholder="Example : Lemon Rice" required>
+
+
+            <label>Quantity (People Count)</label>
+
+            <input type="number" id="quantity" placeholder="Example : 25" required>
+
+
+            <label>Prepared Time</label>
+
+            <input type="time" id="preparedTime" required>
+
+
+            <label>Best Before Time</label>
+
+            <input type="datetime-local" id="expiryTime" required>
+
+
+            <label>Upload Food Image</label>
+
+            <input type="file" id="foodImage" accept="image/*">
+
+
+            <label>Additional Notes</label>
+
+            <textarea id="notes" rows="4" placeholder="Any special instructions..."></textarea>
+
+
+            <button type="submit">
+                🍽 Donate Food
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- Success Popup -->
+
+    <div id="popup" class="popup">
+
+        <h2>🎉 Donation Submitted!</h2>
+
+        <p>Thank You For Helping Hungry People And Animals ❤️</p>
+
+        <button onclick="closePopup()">OK</button>
+
+    </div>
+    <div id="qrcode" style="text-align:center; margin-top:20px;"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+
+    <script src="donor.js"></script>
+
+</body>
+</html>

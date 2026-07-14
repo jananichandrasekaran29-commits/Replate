@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>REPLATE- Home</title>
+
+<link rel="stylesheet" href="homepage.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo-section">
+
+<img src="logo.jpeg" alt="Food Bridge Logo">
+
+<h2>REPLATE</h2>
+
+</div>
+
+<nav>
+
+<a href="about.html">About</a>
+
+<a href="login.html">Login</a>
+
+<a href="register.html">Register</a>
+
+<button id="logoutBtn" class="logout-btn" onclick="logout()">
+Logout
+</button>
+
+</nav>
+
+</header>
+
+<section class="welcome">
+
+<h1>Welcome To REPLATE 🌱</h1>
+
+<p>
+Connecting Surplus Food With Hungry People And Animals
+</p>
+
+</section>
+
+<section class="features">
+
+<!-- Card 1 -->
+<div class="card" onclick="openFeature('donor')">
+<div class="emoji">🍱</div>
+<h2>Donor Module</h2>
+<p>Donate surplus food to needy people.</p>
+</div>
+
+<!-- Card 2 -->
+<div class="card" onclick="openFeature('ngo')">
+<div class="emoji">🏢</div>
+<h2>NGOs Module</h2>
+<p>NGOs can collect and distribute donated food.</p>
+</div>
+
+<!-- Card 3 -->
+<div class="card" onclick="openFeature('sellerbuyer')">
+<div class="emoji">🛒</div>
+<h2>Sellers & Buyers Module</h2>
+<p>Connect sellers and buyers to reduce food waste.</p>
+</div>
+
+<!-- Card 4 -->
+<div class="card" onclick="openFeature('transformation')">
+<div class="emoji">♻️</div>
+<h2>Food Transformation Suggestions</h2>
+<p>Transform leftover food into healthy recipes.</p>
+</div>
+
+<!-- Card 5 -->
+<div class="card" onclick="openFeature('emergency')">
+<div class="emoji">🚨</div>
+<h2>Emergency Hunger Alert</h2>
+<p>Send emergency food requests instantly.</p>
+</div>
+
+<!-- Card 6 -->
+<div class="card" onclick="openFeature('qr')">
+<div class="emoji">📱</div>
+<h2>QR Code Verification</h2>
+<p>Verify food donations securely using QR codes.</p>
+</div>
+
+<!-- Card 7 -->
+<div class="card" onclick="openFeature('animals')">
+<div class="emoji">🐾</div>
+<h2>For Animals</h2>
+<p>Donate leftover food to feed stray animals.</p>
+</div>
+
+<!-- Card 8 -->
+<div class="card" onclick="openFeature('carbon')">
+<div class="emoji">🌱</div>
+<h2>Carbon Savings Certificate</h2>
+<p>Track your environmental contribution and download certificates.</p>
+</div>
+
+<!-- Card 9 -->
+<div class="card" onclick="openFeature('expired')">
+<div class="emoji">♻️</div>
+<h2>Expired Food Uses</h2>
+<p>Learn safe and eco-friendly ways to reuse expired food.</p>
+</div>
+
+</section>
+
+<div id="loginMessage" class="login-message">
+⚠ First you have to Login!
+</div>
+
+
+
+<!-- Homepage JavaScript -->
+<script src="homepage.js"></script>
+
+<!-- QR Code Library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</body>
+</html>

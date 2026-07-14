@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>REPLATE - Seller</title>
+
+<link rel="stylesheet" href="seller.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+🍲 REPLATE
+</div>
+
+
+<nav>
+
+<a href="homepage.html">Home</a>
+
+<a href="#" onclick="logout()">Logout</a>
+
+</nav>
+
+
+</header>
+
+
+
+
+
+<section class="hero">
+
+
+<h1>Become a Food Seller 🍽️</h1>
+
+
+<p>
+Share your surplus food and help reduce food wastage.
+Connect with people who need affordable food.
+</p>
+
+
+</section>
+
+
+
+
+
+
+<section class="container">
+
+
+<div class="form-box">
+
+
+<h2>Add Surplus Food</h2>
+
+
+
+<form id="sellerForm">
+
+
+
+<label>Business Name</label>
+
+<input type="text" placeholder="Enter hotel/shop name" required>
+
+
+
+
+<label>Owner Name</label>
+
+<input type="text" placeholder="Enter owner name" required>
+
+
+
+
+
+<label>Email</label>
+
+<input type="email" placeholder="Enter email" required>
+
+
+
+
+
+<label>Phone Number</label>
+
+<input type="number" placeholder="Enter phone number" required>
+
+
+
+
+
+<label>Food Name</label>
+
+<input type="text" placeholder="Example: Veg Meals" required>
+
+
+
+
+
+<label>Food Category</label>
+
+
+<select>
+
+<option>Select Category</option>
+
+<option>Cooked Food</option>
+
+<option>Packed Food</option>
+
+<option>Bakery Items</option>
+
+<option>Fruits</option>
+
+<option>Vegetables</option>
+
+</select>
+
+
+
+
+
+
+<label>Quantity Available</label>
+
+<input type="text" placeholder="Example: 50 plates">
+
+
+
+
+
+<label>Price Type</label>
+
+
+<select>
+
+<option>Select Option</option>
+
+<option>Free Donation</option>
+
+<option>Low Cost</option>
+
+</select>
+
+
+
+
+
+<label>Food Available Time</label>
+
+<input type="time">
+
+
+
+
+
+<label>Pickup Location</label>
+
+<textarea placeholder="Enter pickup address"></textarea>
+
+
+
+
+
+<label>Food Image</label>
+
+<input type="file">
+
+
+
+
+
+<button type="submit">
+Add Food
+</button>
+
+
+
+
+</form>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="dashboard">
+
+
+<h2>Seller Dashboard</h2>
+
+
+
+<div class="dash-cards">
+
+
+<div>
+<h3>🍱 0</h3>
+<p>Food Added</p>
+</div>
+
+
+
+<div>
+<h3>📦 0</h3>
+<p>Orders Received</p>
+</div>
+
+
+
+<div>
+<h3>♻️ 0</h3>
+<p>Food Saved</p>
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+<script src="seller.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>REPLATE - Buyer</title>
+
+<link rel="stylesheet" href="buyer.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🍲 REPLATE
+</div>
+
+<nav>
+<a href="homepage.html">Home</a>
+<a href="#" onclick="logout()">Logout</a>
+</nav>
+
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<h1>Find Affordable Food 🛒</h1>
+
+<p>
+Search available surplus food near your location.
+</p>
+
+</section>
+
+<!-- Search -->
+
+<section class="search">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Food..."
+onkeyup="searchFood()">
+
+<button onclick="searchFood()">
+Search
+</button>
+
+</section>
+
+<!-- Food Section -->
+
+<section class="food-section">
+
+<h2>Available Foods</h2>
+
+<div class="food-container" id="foodContainer">
+
+<!-- Card 1 -->
+
+<div class="food-card" data-name="Veg Meals">
+
+<div class="food-image">🍱</div>
+
+<h3>Veg Meals</h3>
+
+<p><b>Quantity:</b> 50 Plates</p>
+
+<p><b>Price:</b> ₹20</p>
+
+<p>📍 Chennai</p>
+
+<span class="status available">
+✅ Available
+</span>
+
+<button onclick="showBuyerForm('Veg Meals')">
+Order Now
+</button>
+
+</div>
+
+<!-- Card 2 -->
+
+<div class="food-card" data-name="Fresh Fruits">
+
+<div class="food-image">🍎</div>
+
+<h3>Fresh Fruits</h3>
+
+<p><b>Quantity:</b> 15 Kg</p>
+
+<p><b>Price:</b> Free Donation</p>
+
+<p>📍 Chennai</p>
+
+<span class="status unavailable">
+❌ Not Available
+</span>
+
+<button disabled>
+Unavailable
+</button>
+
+</div>
+
+<!-- Card 3 -->
+
+<div class="food-card" data-name="Bakery Items">
+
+<div class="food-image">🥐</div>
+
+<h3>Bakery Items</h3>
+
+<p><b>Quantity:</b> 30 Packs</p>
+
+<p><b>Price:</b> ₹10</p>
+
+<p>📍 Chennai</p>
+
+<span class="status available">
+✅ Available
+</span>
+
+<button onclick="showBuyerForm('Bakery Items')">
+Order Now
+</button>
+
+</div>
+
+<!-- Card 4 -->
+
+<div class="food-card" data-name="Rice">
+
+<div class="food-image">🍚</div>
+
+<h3>Rice</h3>
+
+<p><b>Quantity:</b> 40 Boxes</p>
+
+<p><b>Price:</b> ₹25</p>
+
+<p>📍 Chennai</p>
+
+<span class="status unavailable">
+❌ Not Available
+</span>
+
+<button disabled>
+Unavailable
+</button>
+
+</div>
+
+<!-- Card 5 -->
+
+<div class="food-card" data-name="Milk">
+
+<div class="food-image">🥛</div>
+
+<h3>Milk Packets</h3>
+
+<p><b>Quantity:</b> 25</p>
+
+<p><b>Price:</b> ₹15</p>
+
+<p>📍 Chennai</p>
+
+<span class="status available">
+✅ Available
+</span>
+
+<button onclick="showBuyerForm('Milk Packets')">
+Order Now
+</button>
+
+</div>
+
+<!-- Card 6 -->
+
+<div class="food-card" data-name="Bread">
+
+<div class="food-image">🍞</div>
+
+<h3>Bread</h3>
+
+<p><b>Quantity:</b> 60 Packs</p>
+
+<p><b>Price:</b> ₹12</p>
+
+<p>📍 Chennai</p>
+
+<span class="status unavailable">
+❌ Not Available
+</span>
+
+<button disabled>
+Unavailable
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Buyer Form -->
+
+<div class="popup" id="popup">
+
+<div class="popup-content">
+
+<h2>Buyer Details</h2>
+
+<form id="buyerForm">
+
+<input
+type="text"
+id="buyerName"
+placeholder="Buyer Name"
+required>
+
+<input
+type="tel"
+id="buyerPhone"
+placeholder="Phone Number"
+required>
+
+<input
+type="text"
+id="buyerAddress"
+placeholder="Delivery Address"
+required>
+
+<input
+type="number"
+id="buyerQuantity"
+placeholder="Required Quantity"
+required>
+
+<input
+type="hidden"
+id="foodName">
+
+<button type="submit">
+Confirm Order
+</button>
+
+<button
+type="button"
+onclick="closePopup()">
+Cancel
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- My Orders -->
+
+<section class="buyer-dashboard">
+
+<h2>My Orders</h2>
+
+<div id="ordersList">
+
+<div class="order-box">
+
+<h3>
+📦 No Orders Yet
+</h3>
+
+<p>
+Your ordered foods will appear here.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="buyer.js"></script>
+
+</body>
+</html>
